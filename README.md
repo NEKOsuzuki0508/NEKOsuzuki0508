@@ -1,3 +1,5 @@
+<p align="center"><img src="./github-avatar.svg" width="96" alt="猫耳のNモノグラム"></p>
+
 <!--
 **NEKOsuzuki0508/NEKOsuzuki0508** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

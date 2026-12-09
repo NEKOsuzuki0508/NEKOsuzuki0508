@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="猫耳のNモノグラム">
+  <circle cx="512" cy="512" r="512" fill="#172338"/>
+  <g fill="none" stroke="#F5EFE0" stroke-width="78" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M335 675V360L689 675V360"/>
+  </g>
+  <g fill="none" stroke="#F5EFE0" stroke-width="54" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M294 374L335 280L376 374"/>
+    <path d="M648 374L689 280L730 374"/>
+  </g>
+  <g fill="#E58B78">
+    <path d="M317 354L335 312L353 354Z"/>
+    <path d="M671 354L689 312L707 354Z"/>
+  </g>
+</svg>
